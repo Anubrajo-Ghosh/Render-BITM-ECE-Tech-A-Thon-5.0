@@ -4,7 +4,8 @@ Built for **BITM ECE Tech-A-Thon** — Agro-Tech Problem Statement 1: *Crop Dise
 
 Upload a photo of a crop leaf → get an instant AI diagnosis, a confidence score, a severity rating, and a remedy tip in English, Hindi or Bengali.
 
-**Live demo:** `https://render-bitm-ece-tech-a-thon-5-0.onrender.com`
+**Live demo-1:** <https://agroscan-crop-disease-diagnostic-portal.onrender.com><br>
+**Live demo-2:** <https://render-bitm-ece-tech-a-thon-5-0.onrender.com>
 
 ## Problem
 
