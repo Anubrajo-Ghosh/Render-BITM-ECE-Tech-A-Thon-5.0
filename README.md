@@ -4,8 +4,8 @@ Built for **BITM ECE Tech-A-Thon** — Agro-Tech Problem Statement 1: *Crop Dise
 
 Upload a photo of a crop leaf → get an instant AI diagnosis, a confidence score, a severity rating, and a remedy tip in English, Hindi or Bengali.
 
-**Live demo-1:** https://agroscan-crop-disease-diagnostic-portal.onrender.com<br>
-**Live demo-2:** https://render-bitm-ece-tech-a-thon-5-0.onrender.com
+**Live demo-1:** <https://agroscan-crop-disease-diagnostic-portal.onrender.com><br>
+**Live demo-2:** <https://render-bitm-ece-tech-a-thon-5-0.onrender.com>
 
 ## Problem
 
@@ -56,6 +56,8 @@ A fine-tuned MobileNetV2 model classifies the uploaded leaf image. The app retur
 ```
 
 ## Model and dataset
+
+**Dataset:** [PlantVillage Potato Disease Dataset (Kaggle)](https://www.kaggle.com/datasets/aarishasifkhan/plantvillage-potato-disease-dataset)
 
 The trained `crop_disease_model.pth` is included. Data: PlantVillage potato images from Kaggle (1000 early blight, 1000 late blight, 152 healthy). The dataset is not in this repo.
 
