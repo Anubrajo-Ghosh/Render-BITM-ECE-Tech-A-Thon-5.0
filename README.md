@@ -1,6 +1,6 @@
 # 🌱 AgroScan — Crop Disease Detection Web App for Farmers
 
-Built for **BITM ECE Tech-A-Thon** — Agro-Tech Problem Statement 1: *Crop Disease Detection Web App for Farmers*.
+Built for **BITM ECE Tech-A-Thon 5.0** — Agro-Tech Problem Statement 1: *Crop Disease Detection Web App for Farmers*.
 
 Upload a photo of a crop leaf → get an instant AI diagnosis, a confidence score, a severity rating, and a remedy tip in English, Hindi or Bengali.
 
